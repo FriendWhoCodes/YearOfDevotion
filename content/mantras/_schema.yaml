@@ -1,0 +1,41 @@
+# Schema for mantra content files
+# Each mantra is a separate YAML file following this structure
+
+schema:
+  id: string          # unique identifier (e.g., "gayatri-mantra")
+  name:
+    sanskrit: string   # Original Sanskrit name
+    hindi: string      # Hindi name
+    english: string    # English name
+  deity: string        # Associated deity
+  source: string       # Vedic/Puranic source
+  category: string     # daily, deity-specific, occasion, healing, etc.
+
+  text:
+    devanagari: string       # Original Devanagari script
+    iast: string             # IAST transliteration
+    hindi_transliteration: string  # Hindi transliteration
+    english_transliteration: string # English transliteration
+
+  meaning:
+    word_by_word:            # Array of {word, meaning} pairs
+      - word: string
+        meaning: string
+    hindi_meaning: string    # Full Hindi translation
+    english_meaning: string  # Full English translation
+
+  benefits: string[]         # List of spiritual/traditional benefits
+  when_to_chant: string      # Best time/occasion
+  count: integer             # Traditional chanting count (108, 11, etc.)
+
+  audio:
+    url: string              # Audio file URL
+    duration: string         # Duration in mm:ss
+
+  tags: string[]             # For search and categorization
+  seo:
+    title: string
+    description: string
+    keywords: string[]
+
+# Example file: gayatri-mantra.yaml

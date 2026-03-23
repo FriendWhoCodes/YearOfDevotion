@@ -1,0 +1,24 @@
+# Schema for Subhashitani (Sanskrit wisdom verses)
+
+schema:
+  id: string
+  name:
+    sanskrit: string
+    english: string
+  source: string        # Chanakya Niti, Hitopadesha, Vidura Niti, etc.
+  category: string      # wisdom, ethics, governance, nature, humor, etc.
+
+  text:
+    devanagari: string
+    iast: string
+
+  meaning:
+    word_by_word:
+      - word: string
+        meaning: string
+    hindi_meaning: string
+    english_meaning: string
+
+  context: string       # When/where this wisdom applies
+  related: string[]     # IDs of related subhashitas
+  tags: string[]

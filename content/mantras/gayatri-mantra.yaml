@@ -1,0 +1,100 @@
+id: gayatri-mantra
+name:
+  sanskrit: गायत्री मन्त्र
+  hindi: गायत्री मंत्र
+  english: Gayatri Mantra
+deity: Savitri (Sun God)
+source: Rigveda 3.62.10
+category: daily
+
+text:
+  devanagari: |
+    ॐ भूर्भुवः स्वः
+    तत्सवितुर्वरेण्यं
+    भर्गो देवस्य धीमहि
+    धियो यो नः प्रचोदयात् ॥
+  iast: |
+    oṃ bhūr bhuvaḥ svaḥ
+    tat savitur vareṇyaṃ
+    bhargo devasya dhīmahi
+    dhiyo yo naḥ pracodayāt
+  hindi_transliteration: |
+    ओम् भूर् भुवः स्वः
+    तत् सवितुर् वरेण्यम्
+    भर्गो देवस्य धीमहि
+    धियो यो नः प्रचोदयात्
+  english_transliteration: |
+    Om Bhur Bhuvah Svah
+    Tat Savitur Varenyam
+    Bhargo Devasya Dhimahi
+    Dhiyo Yo Nah Prachodayat
+
+meaning:
+  word_by_word:
+    - word: ॐ (Om)
+      meaning: The primordial sound, essence of the universe
+    - word: भूः (Bhur)
+      meaning: The physical world (Earth)
+    - word: भुवः (Bhuvah)
+      meaning: The mental world (Atmosphere)
+    - word: स्वः (Svah)
+      meaning: The spiritual world (Heaven)
+    - word: तत् (Tat)
+      meaning: That (referring to the Supreme)
+    - word: सवितुः (Savitur)
+      meaning: Of the Sun (the Creator, Savitri)
+    - word: वरेण्यम् (Varenyam)
+      meaning: Most excellent, worthy of worship
+    - word: भर्गो (Bhargo)
+      meaning: Radiance, divine light
+    - word: देवस्य (Devasya)
+      meaning: Of the Divine
+    - word: धीमहि (Dhimahi)
+      meaning: We meditate upon
+    - word: धियो (Dhiyo)
+      meaning: Intellect, understanding
+    - word: यो (Yo)
+      meaning: Who
+    - word: नः (Nah)
+      meaning: Our
+    - word: प्रचोदयात् (Prachodayat)
+      meaning: May inspire, illuminate
+  hindi_meaning: |
+    हम उस प्रकाशमान देव (सूर्य/सविता) के उत्कृष्ट तेज का ध्यान करते हैं,
+    जो तीनों लोकों (भूः, भुवः, स्वः) में व्याप्त हैं।
+    वे हमारी बुद्धि को सन्मार्ग की ओर प्रेरित करें।
+  english_meaning: |
+    We meditate upon the magnificent radiance of the Divine Sun (Savitri),
+    who pervades the three worlds — the physical, mental, and spiritual.
+    May that supreme light illuminate and inspire our intellect.
+
+benefits:
+  - Enhances concentration and mental clarity
+  - Purifies the mind and environment
+  - Brings spiritual awakening
+  - Traditionally believed to bestow wisdom and knowledge
+  - Creates positive vibrations when chanted collectively
+
+when_to_chant: |
+  Best chanted during Brahma Muhurta (before sunrise), at noon (Sandhya Vandana),
+  and at dusk. Part of daily Sandhya practice. Can be chanted at any time.
+count: 108
+
+tags:
+  - daily-prayer
+  - vedic
+  - sandhya-vandana
+  - universal
+  - beginner-friendly
+  - most-powerful
+
+seo:
+  title: "Gayatri Mantra - Meaning, Benefits & How to Chant | गायत्री मंत्र"
+  description: "Complete Gayatri Mantra with word-by-word meaning in Hindi & English, benefits, best time to chant, and audio. From Rigveda 3.62.10."
+  keywords:
+    - gayatri mantra
+    - gayatri mantra meaning
+    - gayatri mantra in hindi
+    - gayatri mantra benefits
+    - गायत्री मंत्र
+    - गायत्री मंत्र अर्थ
